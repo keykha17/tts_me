@@ -1,0 +1,6 @@
+{
+  "name": "Suara Refleksi",
+  "description": "Studio narasi suara berbahasa Indonesia untuk mengubah teks reflektif menjadi audio jernih dan siap unduh.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
